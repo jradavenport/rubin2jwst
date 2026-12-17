@@ -1,25 +1,11 @@
 {
  "meta": {
   "schema": 1,
-  "generated_utc": "2026-12-16T21:21:42+00:00",
-  "commit": "ce2be3e3048422d761d1a85864512d5a9d727852",
+  "generated_utc": "2026-12-17T18:01:59+00:00",
+  "commit": "a8e27520c08681fe04ce3c9724ea6699bf0048c8",
   "target": "jwst"
  },
  "nights": [
-  {
-   "dayobs": "2026-12-09",
-   "status": "no alerts",
-   "n_new_objects": 0,
-   "nearest_alert_deg": null,
-   "n_in_boxes": null,
-   "n_match": 0,
-   "n_tight": 0,
-   "track_start_utc": "2026-12-10T01:00:00Z",
-   "track_end_utc": "2026-12-10T08:44:59Z",
-   "ra_mid": 80.688,
-   "dec_mid": 11.133,
-   "checked_utc": "2026-12-13T04:50+00:00"
-  },
   {
    "dayobs": "2026-12-10",
    "status": "no alerts",
@@ -79,7 +65,7 @@
   {
    "dayobs": "2026-12-14",
    "status": "not covered",
-   "n_new_objects": 11138,
+   "n_new_objects": 11145,
    "nearest_alert_deg": 45.51,
    "n_in_boxes": null,
    "n_match": 0,
@@ -88,7 +74,7 @@
    "track_end_utc": "2026-12-15T08:24:59Z",
    "ra_mid": 80.971,
    "dec_mid": 11.154,
-   "checked_utc": "2026-12-16T21:21+00:00"
+   "checked_utc": "2026-12-17T18:01+00:00"
   },
   {
    "dayobs": "2026-12-15",
@@ -102,7 +88,21 @@
    "track_end_utc": "2026-12-16T08:19:59Z",
    "ra_mid": 81.045,
    "dec_mid": 11.195,
-   "checked_utc": "2026-12-16T21:21+00:00"
+   "checked_utc": "2026-12-17T18:01+00:00"
+  },
+  {
+   "dayobs": "2026-12-16",
+   "status": "not covered",
+   "n_new_objects": 7601,
+   "nearest_alert_deg": 45.68,
+   "n_in_boxes": null,
+   "n_match": 0,
+   "n_tight": 0,
+   "track_start_utc": "2026-12-17T00:35:00Z",
+   "track_end_utc": "2026-12-17T08:15:00Z",
+   "ra_mid": 81.129,
+   "dec_mid": 11.246,
+   "checked_utc": "2026-12-17T18:01+00:00"
   }
  ]
 }

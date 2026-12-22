@@ -1,8 +1,8 @@
 {
  "meta": {
   "schema": 1,
-  "generated_utc": "2026-12-21T21:16:34+00:00",
-  "commit": "d8b238af074e6b24fd44c01d2d30a98dfb5ecd40",
+  "generated_utc": "2026-12-22T19:35:45+00:00",
+  "commit": "3fa83a354672599f8ac59f57b51f9593ba5923c4",
   "target": "jwst"
  },
  "target": {
@@ -10,18 +10,18 @@
   "name": "JWST"
  },
  "last_night": {
-  "dayobs": "2026-12-20",
+  "dayobs": "2026-12-21",
   "status": "not covered",
-  "n_new_objects": 45577,
-  "nearest_alert_deg": 27.31,
+  "n_new_objects": 54173,
+  "nearest_alert_deg": 47.93,
   "n_in_boxes": null,
   "n_match": 0,
   "n_tight": 0,
-  "track_start_utc": "2026-12-21T00:20:00Z",
-  "track_end_utc": "2026-12-21T07:59:59Z",
-  "ra_mid": 81.575,
-  "dec_mid": 11.555,
-  "checked_utc": "2026-12-21T21:16+00:00",
+  "track_start_utc": "2026-12-22T00:20:00Z",
+  "track_end_utc": "2026-12-22T07:59:59Z",
+  "ra_mid": 81.713,
+  "dec_mid": 11.656,
+  "checked_utc": "2026-12-22T19:35+00:00",
   "matches": []
  },
  "last_match": null,
@@ -33,8 +33,8 @@
  },
  "totals": {
   "first_night": "2025-10-24",
-  "nights_checked": 423,
-  "nights_with_alerts": 163,
+  "nights_checked": 424,
+  "nights_with_alerts": 164,
   "nights_covered": 0,
   "n_detections": 0,
   "n_candidates": 0
